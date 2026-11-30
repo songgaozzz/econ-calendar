@@ -12,18 +12,6 @@
   * { box-sizing: border-box; }
   html, body { margin:0; height:100%; background:var(--bg); color:var(--ink);
     font-family: "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; }
-  header {
-    display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px;
-    padding:12px 18px; background:#fff; border-bottom:1px solid var(--line);
-    position:sticky; top:0; z-index:20;
-  }
-  h1 { font-size:18px; margin:0; color:#1f4e79; }
-  .page-link {
-    display:inline-block; background:#c0392b; color:#fff; font-weight:700;
-    font-size:14px; padding:8px 16px; border-radius:8px; text-decoration:none;
-    box-shadow:0 2px 6px rgba(192,57,43,.35); letter-spacing:.04em;
-  }
-  .page-link:hover { background:#a93226; color:#fff; }
   .nav { display:flex; align-items:center; gap:8px; }
   .nav button, .nav label, .filters button, .filters label {
     border:1px solid var(--line); background:#fff; border-radius:6px;
@@ -53,7 +41,7 @@
     padding:0 !important; border-radius:0 !important; cursor:default;
   }
   .legend { font-size:12px; color:var(--muted); }
-  .wrap { display:block; padding:12px 18px 24px; height:calc(100% - 62px); min-height:0; }
+  .wrap { display:block; width:min(1100px,100%); margin:0 auto; padding:12px 16px 24px; height:calc(100% - 124px); min-height:0; }
   @media (max-width: 960px) { .wrap { height:auto; } }
   .cal { background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; min-height:0; height:100%; }
   .dow { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); flex-shrink:0; position:relative; z-index:2;
@@ -186,15 +174,24 @@
   .ics-tips li { margin:2px 0; }
   .ics-note { margin:8px 0 0; padding:8px 10px; background:#fff8e6; border:1px solid #f1dfae; border-radius:8px; color:#6b5313; font-size:12px; }
   @media (max-width: 560px) { .ics-grid { flex-direction:column; align-items:center; } .ics-main { width:100%; } }
-</style>
+.topbar{position:sticky;top:0;z-index:20;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+header{padding:0 16px;background:#fff;border-bottom:1px solid var(--line)}
+.stripe{height:4px;background:linear-gradient(90deg,#1b3a5f 0 25%,#0a5c36 25% 50%,#093656 50% 75%,#8c1d18 75% 100%)}
+.hwrap{display:flex;align-items:stretch;gap:4px 20px;max-width:1100px;margin:0 auto;height:56px;overflow-x:auto;scrollbar-width:none}
+.hwrap::-webkit-scrollbar{display:none}
+.emblem{display:flex;align-items:center;flex-shrink:0} .emblem svg{width:24px;height:24px;display:block} .emblem img.flag{height:24px;width:auto;display:block;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.08)} .emblem .flags{display:flex;gap:6px;align-items:center} .emblem .flags img.flag{height:20px}
+.brand{display:flex;align-items:center;font-size:17px;font-weight:800;color:#1b3a5f;letter-spacing:.14em;text-decoration:none;white-space:nowrap;flex-shrink:0}
+.page-link{display:flex;align-items:center;color:#3a4452;font-weight:600;font-size:14px;letter-spacing:.04em;text-decoration:none;padding:0 2px;white-space:nowrap;border-bottom:2px solid transparent}
+.page-link:hover{color:#1f4e79;border-bottom-color:#1f4e79}
+.page-link.on{color:#1f4e79;font-weight:800;border-bottom-color:#1f4e79}
+.nav-sep{width:1px;height:20px;background:var(--line);flex-shrink:0;align-self:center}
+@media (max-width:640px){header{padding:0 10px} .brand{font-size:16px}}.toolbar{position:sticky;top:60px;z-index:15;background:#fff;border-bottom:1px solid var(--line)}
+.toolbar .tinner{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:8px 16px}
+.toolbar .credit{margin-left:auto;white-space:nowrap}</style>
 </head>
 <body>
-<header>
-  <h1>全球财经日历</h1>
-  <a class="page-link" href="index.html">列表页</a>
-  <a class="page-link" href="policy.html">政策宽表</a>
-  <a class="page-link" href="daily.html">日报</a>
-  <a class="page-link" href="indicators.html">指标图表</a>
+<div class="topbar"><header><div class="hwrap"><span class="emblem"><span class="flags"><img class="flag" src="assets/flags/us.svg" alt="美国"><img class="flag" src="assets/flags/br.svg" alt="巴西"><img class="flag" src="assets/flags/ar.svg" alt="阿根廷"><img class="flag" src="assets/flags/cn.svg" alt="中国"></span></span><a class="brand" href="index.html">财经日历</a><a class="page-link on" href="month.html">月历</a><a class="page-link" href="index.html">列表</a><a class="page-link" href="daily.html">日报总览</a><a class="page-link" href="indicators.html">指标图表</a><a class="page-link" href="fx-map.html">汇率地图</a><a class="page-link" href="policy.html">政策宽表</a></div></header><div class="stripe"></div></div>
+<div class="toolbar"><div class="tinner">
   <div class="nav">
     <button type="button" id="prev">‹</button>
     <label class="sel-label" for="monthSelect">月份</label>
@@ -221,8 +218,10 @@
     <label><input type="radio" name="typeMode" id="modeInd"> 仅产业</label>
     <span class="legend">北京时间 · 点击事件弹出详情</span>
   </div>
-  <button type="button" class="ics-btn" id="icsBtn" title="手机扫码或复制链接，把日历导入 Outlook / iPhone / Google">📅 订阅/导入日历</button>
-<span class="site-credit" style="position:absolute;right:18px;bottom:1px;font-size:10px;color:#8a8f99;white-space:nowrap;line-height:1">by <a href="https://github.com/songgaozzz" target="_blank" rel="noopener" style="color:#8a8f99;text-decoration:none">Sean Lau (@songgaozzz)</a></span></header>
+    <button type="button" class="ics-btn" id="icsBtn" title="手机扫码或复制链接，把日历导入 Outlook / iPhone / Google">📅 订阅/导入日历</button>
+
+  <span class="credit"><span class="site-credit" style="font-size:10px;color:#8a8f99;white-space:nowrap;line-height:1">by <a href="https://github.com/songgaozzz" target="_blank" rel="noopener" style="color:#8a8f99;text-decoration:none">Sean Lau (@songgaozzz)</a></span></span>
+</div></div>
 <div class="wrap">
   <div class="cal">
     <div class="dow">
