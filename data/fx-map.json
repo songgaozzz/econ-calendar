@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "Yahoo Finance",
-  "rate_date": "2026-12-28",
-  "base_date_1w": "2026-12-21",
-  "base_date_1m": "2026-11-28",
+  "rate_date": "2026-12-29",
+  "base_date_1w": "2026-12-22",
+  "base_date_1m": "2026-11-29",
   "base_date_ytd": "2025-12-31",
   "entries": [
     {
@@ -11,11 +11,11 @@
       "country_en": "China",
       "currency": "CNY",
       "ticker": "CNY=X",
-      "rate": 6.6713,
-      "change_1d": -0.51,
-      "change_1w": -0.51,
-      "change_1m": 0.11,
-      "change_ytd": -4.64,
+      "rate": 6.6609,
+      "change_1d": -0.66,
+      "change_1w": -0.66,
+      "change_1m": -0.05,
+      "change_ytd": -4.79,
       "map_keys": [
         "China"
       ]
@@ -25,11 +25,11 @@
       "country_en": "United States of America",
       "currency": "DXY",
       "ticker": "DX-Y.NYB",
-      "rate": 106.42,
-      "change_1d": 0.34,
-      "change_1w": 0.25,
-      "change_1m": 2.32,
-      "change_ytd": 8.28,
+      "rate": 106.77,
+      "change_1d": 0.35,
+      "change_1w": 0.62,
+      "change_1m": 2.66,
+      "change_ytd": 8.64,
       "map_keys": [
         "United States of America"
       ],
@@ -40,11 +40,11 @@
       "country_en": "Brazil",
       "currency": "BRL",
       "ticker": "BRL=X",
-      "rate": 5.672,
+      "rate": 5.6739,
       "change_1d": 0.47,
-      "change_1w": -0.07,
-      "change_1m": 0.38,
-      "change_ytd": 3.58,
+      "change_1w": 0.59,
+      "change_1m": 0.42,
+      "change_ytd": 3.61,
       "map_keys": [
         "Brazil"
       ]
@@ -55,8 +55,8 @@
       "currency": "ARS",
       "ticker": "ARS=X",
       "rate": 1629.0,
-      "change_1d": -0.09,
-      "change_1w": 3.26,
+      "change_1d": -0.06,
+      "change_1w": 0.14,
       "change_1m": 1.73,
       "change_ytd": 12.23,
       "map_keys": [
@@ -68,11 +68,11 @@
       "country_en": "Russia",
       "currency": "RUB",
       "ticker": "RUB=X",
-      "rate": 82.485,
-      "change_1d": -0.47,
-      "change_1w": 2.15,
-      "change_1m": 0.5,
-      "change_ytd": 3.76,
+      "rate": 82.235,
+      "change_1d": 0.24,
+      "change_1w": -0.45,
+      "change_1m": 0.2,
+      "change_ytd": 3.45,
       "map_keys": [
         "Russia"
       ]
@@ -82,11 +82,11 @@
       "country_en": "Ukraine",
       "currency": "UAH",
       "ticker": "UAH=X",
-      "rate": 44.8204,
-      "change_1d": 2.88,
-      "change_1w": 1.91,
-      "change_1m": 2.59,
-      "change_ytd": 6.28,
+      "rate": 44.969,
+      "change_1d": 3.28,
+      "change_1w": 2.66,
+      "change_1m": 2.93,
+      "change_ytd": 6.63,
       "map_keys": [
         "Ukraine"
       ]
@@ -96,11 +96,11 @@
       "country_en": "Canada",
       "currency": "CAD",
       "ticker": "CAD=X",
-      "rate": 1.4353,
-      "change_1d": -0.1,
-      "change_1w": -0.48,
-      "change_1m": 0.75,
-      "change_ytd": 4.8,
+      "rate": 1.4407,
+      "change_1d": 0.42,
+      "change_1w": 0.3,
+      "change_1m": 1.14,
+      "change_ytd": 5.2,
       "map_keys": [
         "Canada"
       ]
@@ -110,11 +110,11 @@
       "country_en": "Mexico",
       "currency": "MXN",
       "ticker": "MXN=X",
-      "rate": 19.891,
-      "change_1d": -0.11,
-      "change_1w": -1.09,
-      "change_1m": 0.96,
-      "change_ytd": 10.64,
+      "rate": 19.903,
+      "change_1d": 0.21,
+      "change_1w": -0.19,
+      "change_1m": 1.02,
+      "change_ytd": 10.7,
       "map_keys": [
         "Mexico"
       ]
@@ -124,11 +124,11 @@
       "country_en": "Egypt",
       "currency": "EGP",
       "ticker": "EGP=X",
-      "rate": 53.83,
-      "change_1d": -0.11,
-      "change_1w": 2.29,
-      "change_1m": -1.75,
-      "change_ytd": 12.86,
+      "rate": 53.74,
+      "change_1d": -0.27,
+      "change_1w": -0.23,
+      "change_1m": -1.92,
+      "change_ytd": 12.68,
       "map_keys": [
         "Egypt"
       ]
@@ -138,11 +138,11 @@
       "country_en": "Bangladesh",
       "currency": "BDT",
       "ticker": "BDT=X",
-      "rate": 125.15,
-      "change_1d": 3.44,
-      "change_1w": 3.51,
-      "change_1m": 3.04,
-      "change_ytd": 3.59,
+      "rate": 125.28,
+      "change_1d": 3.65,
+      "change_1w": 3.47,
+      "change_1m": 3.14,
+      "change_ytd": 3.7,
       "map_keys": [
         "Bangladesh"
       ]
@@ -152,11 +152,11 @@
       "country_en": "Japan",
       "currency": "JPY",
       "ticker": "JPY=X",
-      "rate": 162.57,
-      "change_1d": 0.47,
-      "change_1w": 0.54,
-      "change_1m": 2.06,
-      "change_ytd": 3.94,
+      "rate": 162.73,
+      "change_1d": 0.51,
+      "change_1w": 0.64,
+      "change_1m": 2.16,
+      "change_ytd": 4.04,
       "map_keys": [
         "Japan"
       ]
@@ -166,11 +166,11 @@
       "country_en": "Thailand",
       "currency": "THB",
       "ticker": "THB=X",
-      "rate": 34.02,
-      "change_1d": -0.06,
-      "change_1w": -0.57,
-      "change_1m": 0.0,
-      "change_ytd": 8.17,
+      "rate": 33.97,
+      "change_1d": 0.21,
+      "change_1w": -0.53,
+      "change_1m": -0.15,
+      "change_ytd": 8.01,
       "map_keys": [
         "Thailand"
       ]
@@ -180,11 +180,11 @@
       "country_en": "Pakistan",
       "currency": "PKR",
       "ticker": "PKR=X",
-      "rate": 275.79,
-      "change_1d": 3.07,
-      "change_1w": 2.7,
-      "change_1m": 3.08,
-      "change_ytd": -1.47,
+      "rate": 275.75,
+      "change_1d": 3.09,
+      "change_1w": 3.13,
+      "change_1m": 3.06,
+      "change_ytd": -1.48,
       "map_keys": [
         "Pakistan"
       ]
@@ -194,11 +194,11 @@
       "country_en": "Taiwan",
       "currency": "TWD",
       "ticker": "TWD=X",
-      "rate": 33.06,
-      "change_1d": 0.02,
-      "change_1w": -0.13,
-      "change_1m": 0.43,
-      "change_ytd": 5.81,
+      "rate": 33.005,
+      "change_1d": 0.06,
+      "change_1w": -0.03,
+      "change_1m": 0.26,
+      "change_ytd": 5.64,
       "map_keys": [
         "Taiwan"
       ]
@@ -208,11 +208,11 @@
       "country_en": "Turkey",
       "currency": "TRY",
       "ticker": "TRY=X",
-      "rate": 51.6518,
-      "change_1d": 0.07,
-      "change_1w": 0.65,
-      "change_1m": 1.73,
-      "change_ytd": 20.25,
+      "rate": 51.6963,
+      "change_1d": 0.09,
+      "change_1w": 0.46,
+      "change_1m": 1.82,
+      "change_ytd": 20.36,
       "map_keys": [
         "Turkey"
       ]
@@ -222,11 +222,11 @@
       "country_en": "Malaysia",
       "currency": "MYR",
       "ticker": "MYR=X",
-      "rate": 4.165,
-      "change_1d": -0.05,
-      "change_1w": -0.41,
-      "change_1m": 1.26,
-      "change_ytd": 2.97,
+      "rate": 4.157,
+      "change_1d": 0.02,
+      "change_1w": -0.61,
+      "change_1m": 1.07,
+      "change_ytd": 2.77,
       "map_keys": [
         "Malaysia"
       ]
@@ -236,11 +236,11 @@
       "country_en": "Philippines",
       "currency": "PHP",
       "ticker": "PHP=X",
-      "rate": 64.158,
-      "change_1d": 0.27,
-      "change_1w": 0.44,
-      "change_1m": 0.86,
-      "change_ytd": 8.97,
+      "rate": 64.186,
+      "change_1d": 0.38,
+      "change_1w": -0.01,
+      "change_1m": 0.91,
+      "change_ytd": 9.02,
       "map_keys": [
         "Philippines"
       ]
@@ -250,11 +250,11 @@
       "country_en": "South Korea",
       "currency": "KRW",
       "ticker": "KRW=X",
-      "rate": 1337.95,
-      "change_1d": 0.13,
-      "change_1w": -0.33,
-      "change_1m": -0.42,
-      "change_ytd": -6.95,
+      "rate": 1330.85,
+      "change_1d": -0.18,
+      "change_1w": -0.05,
+      "change_1m": -0.94,
+      "change_ytd": -7.45,
       "map_keys": [
         "South Korea"
       ]
@@ -264,11 +264,11 @@
       "country_en": "Australia",
       "currency": "AUD",
       "ticker": "AUDUSD=X",
-      "rate": 1.5353,
-      "change_1d": -0.16,
-      "change_1w": -0.75,
-      "change_1m": 1.88,
-      "change_ytd": 2.83,
+      "rate": 1.5391,
+      "change_1d": 0.19,
+      "change_1w": -0.06,
+      "change_1m": 2.13,
+      "change_ytd": 3.09,
       "map_keys": [
         "Australia"
       ]
@@ -278,11 +278,11 @@
       "country_en": "European Union",
       "currency": "EUR",
       "ticker": "EURUSD=X",
-      "rate": 0.9369,
-      "change_1d": 0.01,
-      "change_1w": 0.07,
-      "change_1m": 2.8,
-      "change_ytd": 10.06,
+      "rate": 0.9407,
+      "change_1d": 0.64,
+      "change_1w": 0.72,
+      "change_1m": 3.21,
+      "change_ytd": 10.51,
       "map_keys": [
         "Germany",
         "France",
@@ -312,11 +312,11 @@
       "country_en": "Germany",
       "currency": "EUR",
       "ticker": "EURUSD=X",
-      "rate": 0.9369,
-      "change_1d": 0.01,
-      "change_1w": 0.07,
-      "change_1m": 2.8,
-      "change_ytd": 10.06,
+      "rate": 0.9407,
+      "change_1d": 0.64,
+      "change_1w": 0.72,
+      "change_1m": 3.21,
+      "change_ytd": 10.51,
       "map_keys": [
         "Germany"
       ]
@@ -327,8 +327,8 @@
       "currency": "IDR",
       "ticker": "IDR=X",
       "rate": 18458.0,
-      "change_1d": 0.05,
-      "change_1w": 0.21,
+      "change_1d": 0.25,
+      "change_1w": 0.43,
       "change_1m": 4.24,
       "change_ytd": 10.47,
       "map_keys": [
@@ -340,11 +340,11 @@
       "country_en": "United Kingdom",
       "currency": "GBP",
       "ticker": "GBPUSD=X",
-      "rate": 0.7828,
-      "change_1d": -0.19,
-      "change_1w": 0.07,
-      "change_1m": 2.61,
-      "change_ytd": 5.42,
+      "rate": 0.7854,
+      "change_1d": 0.43,
+      "change_1w": 0.36,
+      "change_1m": 2.95,
+      "change_ytd": 5.78,
       "map_keys": [
         "United Kingdom"
       ]
@@ -354,11 +354,11 @@
       "country_en": "Algeria",
       "currency": "DZD",
       "ticker": "DZD=X",
-      "rate": 139.5,
-      "change_1d": -0.16,
-      "change_1w": -0.46,
-      "change_1m": 2.13,
-      "change_ytd": 8.13,
+      "rate": 139.65,
+      "change_1d": 0.06,
+      "change_1w": 0.03,
+      "change_1m": 2.24,
+      "change_ytd": 8.24,
       "map_keys": [
         "Algeria"
       ]
